@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VS Code
+.vscode/
+
+# Datasets
+train_sample.csv
+c:\projects\train.csv
+
+# Model
+# sentiment_model.pkl (Keeping this in repo as it is small < 1MB)
+
+# Environment
+.env
+venv/
